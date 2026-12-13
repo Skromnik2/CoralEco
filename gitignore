@@ -1,0 +1,16 @@
+# Downloaded dataset and custom test images
+data/
+custom_images/
+
+# Python cache and virtual environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
